@@ -1,0 +1,79 @@
+<RealityScan version="2.2.0.119430" sceneRevision="14" sceneId="{089B862F-2646-4C91-B692-51A53F52916A}">
+    <certificates>
+    </certificates>
+    <coordinates>
+        <projectCoordinates index="-1"/>
+    </coordinates>
+    <source>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000001.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000002.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000003.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000004.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000005.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000006.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000007.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000008.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000009.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000010.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000011.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000012.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000013.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000014.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000015.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000016.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000017.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000018.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000019.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000020.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000021.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000022.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000023.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000024.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000025.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000026.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000027.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000028.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000029.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000030.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000031.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000032.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000033.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000034.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000035.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000036.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000037.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000038.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000039.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000040.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000041.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000042.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000043.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000044.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000045.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000046.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000047.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000048.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000049.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000050.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000051.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+        <input fileName="..\..\..\Mobile Devices\Pura mini 1 frames\frame000052.png" width="1920" height="1080" wicPixelFormat="6FDDC324-4E03-4BFE-B185-3D77768DC90C"/>
+    </source>
+    <reconstructions selectedComponentId="{6862FE52-569D-42E1-A415-69ECB5B6F371}">
+        <component name="Component 0" id="{6862FE52-569D-42E1-A415-69ECB5B6F371}" classId="{21845778-D8E3-435C-9493-2E39FEE10F29}" fileName="2 pura kecil\sfm3.dat" selectedModel="1" sfmVisible="0"> 
+            <colorNormalization name="colorNormalization" fileName="2 pura kecil\colorNormalization3.dat" />
+            <metadata fileName="2 pura kecil\metadata3.dat"/>
+            <model name="Model 1" fileName="2 pura kecil\model7.dat" unwrappedArea="0.0000000000000000e+00" unwrappLargeTriRemThr="0.000000" minimalTexelSize="0.0000000000000000e+00" texturesUtilization="0.0000000000000000e+00" texelSize="0.0000000000000000e+00" chartsGutterSize="0" averageEdgeLength="0.0000000000000000e+00" coloringStyle="10" texturingStyle="2147483647" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="2147483647" unwrappingMethod ="2147483647" unwrapModifiers ="0" unwrapName="" cleanMark="2" selectedTxLayerGuid="{00000040-0000-0000-0000-000000000000}" depthMapsLibVersion="1"  >
+            </model>
+            <model name="Model 2" fileName="2 pura kecil\model8.dat" unwrappedArea="1.4796814561332514e+04" unwrappLargeTriRemThr="400.000000" minimalTexelSize="1.6324363648891449e-02" texturesUtilization="7.0380306243896484e-01" texelSize="1.8838662654161453e-02" chartsGutterSize="2" averageEdgeLength="4.8677248205825849e-02" coloringStyle="11" texturingStyle="2" minimalAdaptiveTexelSize="0.0000000000000000e+00" maximalAdaptiveTexelSize="0.0000000000000000e+00" unwrappingStyle="0" unwrappingMethod ="0" unwrapModifiers ="1" unwrapName="C7B91536-E3A1-4A66-9AC9-487B832307BF00bc8130841fa200fc04320af0cde92b" cleanMark="2" selectedTxLayerGuid="{3C0F7A1A-024F-46D8-9E2F-239AE7B140ED}" depthMapsLibVersion="1"  >
+                <textures>
+                    <textureLayer id="{CA5DD94E-C8A7-4CAD-B46C-F45E66F22094}" />
+                    <textureLayer texturingStyle="2" inputLayer="1" computationTime="57" id="{3C0F7A1A-024F-46D8-9E2F-239AE7B140ED}" />
+                </textures>
+            </model>
+        </component>
+    </reconstructions>
+    <entities name="entities" fileName="2 pura kecil\entities2.dat"/>
+    <animation fileName="2 pura kecil\animation2.dat"/>
+    <controlpoints fileName="2 pura kecil\controlpoints2.dat"/>
+    <appConfig fileName="2 pura kecil\appConfig2.dat" />
+</RealityScan>
